@@ -1,4 +1,3 @@
-::: {align="center"}
 # Hi there, I'm Nguyen 👋
 
 ### Full Stack Developer \| AI Enthusiast \| Lifelong Learner
@@ -8,21 +7,20 @@ software more useful.
 
 [![GitHub](https://img.shields.io/badge/GitHub-HoSuTrungNguyen3105-181717?style=for-the-badge&logo=github)](https://github.com/HoSuTrungNguyen3105)
 [![Location](https://img.shields.io/badge/Location-Da%20Nang%2C%20Vietnam-red?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Da+Nang+Vietnam)
-:::
 
 ------------------------------------------------------------------------
 
 ## 👨‍💻 About Me
 
--   🌱 I'm continuously improving my skills in **Full Stack
-    Development** and **AI-powered applications**.
--   💻 I enjoy building user-friendly web applications, REST APIs, and
-    practical software solutions.
--   🤖 I'm interested in applying AI to document processing, knowledge
-    management, and productivity workflows.
--   🧠 I use AI-assisted development tools to research, debug, learn,
-    and improve my workflow.
--   📍 Based in **Da Nang, Vietnam**.
+- 🌱 I’m continuously improving my skills in **Full Stack Development**
+  and **AI-powered applications**.
+- 💻 I enjoy building user-friendly web applications, REST APIs, and
+  practical software solutions.
+- 🤖 I’m interested in applying AI to document processing, knowledge
+  management, and productivity workflows.
+- 🧠 I use AI-assisted development tools to research, debug, learn, and
+  improve my workflow.
+- 📍 Based in **Da Nang, Vietnam**.
 
 ## 🛠️ Tech Stack
 
@@ -56,65 +54,59 @@ Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=s
 
 ### AI & Learning Areas
 
--   AI-assisted application development
--   LLM API integration and workflow automation
--   Exploring Retrieval-Augmented Generation (RAG) and AI agents
+- AI-assisted application development
+- LLM API integration and workflow automation
+- Exploring Retrieval-Augmented Generation (RAG) and AI agents
 
 ## 🚀 Featured Projects
 
-### 🧠 AI Knowledge Hub --- Intelligent Document Assistant
+### 🧠 AI Knowledge Hub — Intelligent Document Assistant
 
 An AI-focused project exploring document assistance and knowledge
 workflows.
 
--   Building an interface for interacting with knowledge and documents.
--   Backend powered by **Python / FastAPI**.
--   Exploring AI integrations and workflow automation with **n8n**.
--   Repository: [AI Knowledge
-    Hub](https://github.com/HoSuTrungNguyen3105/AI_Knowledge_Hub_Intelligent_Document_Assistant)
+- Backend powered by **Python / FastAPI**.
+- Exploring AI integrations and workflow automation with **n8n**.
+- Repository: [AI Knowledge
+  Hub](https://github.com/HoSuTrungNguyen3105/AI_Knowledge_Hub_Intelligent_Document_Assistant)
 
-### 🎮 EduPlay --- Educational Games
+### 🎮 EduPlay — Educational Games
 
 A web-based educational experience designed to make learning more
 engaging for primary-school students.
 
--   Built with **React** and **Vite**.
--   Combines learning activities, game-inspired interactions, and an
-    educational theme.
--   Live demo:
-    [EduPlay](https://hosutrungnguyen3105.github.io/educational-games/)
--   Repository: [Educational
-    Games](https://github.com/HoSuTrungNguyen3105/educational-games)
+- Built with **React** and **Vite**.
+- Combines learning activities, game-inspired interactions, and an
+  educational theme.
+- Live demo:
+  [EduPlay](https://hosutrungnguyen3105.github.io/educational-games/)
+- Repository: [Educational
+  Games](https://github.com/HoSuTrungNguyen3105/educational-games)
 
-### ♻️ ReUseHub --- Reuse & Exchange Platform
+### ♻️ ReUseHub — Reuse & Exchange Platform
 
 A project concept for connecting people who want to reuse, exchange, or
 find second-hand items.
 
--   Focus on a practical marketplace experience.
--   Exploring **GraphQL**, **Apollo Client**, and **MongoDB**.
--   Repository:
-    [MarketPlace](https://github.com/HoSuTrungNguyen3105/MarketPlace)
+- Exploring **GraphQL**, **Apollo Client**, and **MongoDB**.
+- Repository:
+  [MarketPlace](https://github.com/HoSuTrungNguyen3105/MarketPlace)
 
 ## 📊 GitHub Statistics
 
-::: {align="center"}
 ![GitHub
 Stats](https://github-readme-stats.vercel.app/api?username=HoSuTrungNguyen3105&show_icons=true&theme=tokyonight&hide_border=true)
+
 ![Top
 Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HoSuTrungNguyen3105&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub
 Streak](https://streak-stats.demolab.com?user=HoSuTrungNguyen3105&theme=tokyonight&hide_border=true)
-:::
 
 ## 📫 Connect With Me
 
--   GitHub:
-    [@HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
+- GitHub: [@HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 *Thanks for visiting my profile! Feel free to explore my repositories.*
-:::
