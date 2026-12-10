@@ -1,7 +1,3 @@
-<div align="center">
-
-
-
 \# Hi there, I'm Nguyen 👋
 
 
@@ -14,15 +10,9 @@ Building modern web applications and exploring practical AI integrations, multi-
 
 
 
-\[!\[GitHub](https://img.shields.io/badge/GitHub-HoSuTrungNguyen3105-181717?style=for-the-badge\&logo=github)](https://github.com/HoSuTrungNguyen3105)
+!\[GitHub](https://img.shields.io/badge/GitHub-HoSuTrungNguyen3105-181717?style=for-the-badge\&logo=github)
 
-
-
-\[!\[Location](https://img.shields.io/badge/Location-Da%20Nang%2C%20Vietnam-red?style=for-the-badge\&logo=googlemaps\&logoColor=white)](https://www.google.com/maps/search/?api=1\&query=Da+Nang+Vietnam)
-
-
-
-</div>
+!\[Location](https://img.shields.io/badge/Location-Da\_Nang,\_Vietnam-red?style=for-the-badge\&logo=googlemaps\&logoColor=white)
 
 
 
@@ -46,6 +36,10 @@ Building modern web applications and exploring practical AI integrations, multi-
 
 
 
+\---
+
+
+
 \## 🛠️ Technical Skills
 
 
@@ -54,7 +48,7 @@ Building modern web applications and exploring practical AI integrations, multi-
 
 
 
-\- Multi-model AI integration
+\- Multi-model AI Integration
 
 \- LLM API Integration
 
@@ -62,9 +56,9 @@ Building modern web applications and exploring practical AI integrations, multi-
 
 \- Function Calling \& Tool Execution
 
-\- AI-assisted Coding \& Debugging
-
 \- Prompt Engineering
+
+\- AI-assisted Coding \& Debugging
 
 \- Workflow Automation with n8n
 
@@ -94,9 +88,13 @@ Tools I use for software development, research, problem-solving, and exploring A
 
 
 
+AI providers currently integrated into MindFlow AI:
+
+
+
 !\[OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
 
-!\[Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
+!\[Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
 
 !\[Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
 
@@ -148,7 +146,7 @@ Tools I use for software development, research, problem-solving, and exploring A
 
 !\[PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=fff)
 
-!\[C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)
+!\[C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)
 
 
 
@@ -176,7 +174,7 @@ Tools I use for software development, research, problem-solving, and exploring A
 
 
 
-\## 🚀 AI Project
+\## 🚀 AI Projects
 
 
 
@@ -230,10 +228,6 @@ Next.js · FastAPI · Python · MongoDB · Zustand · Tailwind CSS · Docker Com
 
 
 
-<div align="center">
-
-
-
 !\[GitHub Stats](https://github-readme-stats.vercel.app/api?username=HoSuTrungNguyen3105\&show\_icons=true\&theme=tokyonight\&hide\_border=true)
 
 
@@ -243,10 +237,6 @@ Next.js · FastAPI · Python · MongoDB · Zustand · Tailwind CSS · Docker Com
 
 
 !\[GitHub Streak](https://streak-stats.demolab.com?user=HoSuTrungNguyen3105\&theme=tokyonight\&hide\_border=true)
-
-
-
-</div>
 
 
 
@@ -264,13 +254,9 @@ Next.js · FastAPI · Python · MongoDB · Zustand · Tailwind CSS · Docker Com
 
 
 
-<div align="center">
+\---
 
 
 
-\*Thanks for visiting my profile! Let's build something intelligent together.\*
-
-
-
-</div>
+\*\*Thanks for visiting my profile! Let's build something intelligent together.\*\*
 
