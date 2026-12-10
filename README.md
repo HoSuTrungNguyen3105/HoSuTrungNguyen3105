@@ -1,262 +1,124 @@
-\# Hi there, I'm Nguyen 👋
+<div align="center">
 
+# Hi there, I'm Nguyen 👋
 
+### Full-Stack Developer \| AI Application Developer
 
-\### Full-Stack Developer | AI Application Developer
+Building full-stack web applications and exploring practical AI
+integrations, multi-model workflows, and intelligent agents.
 
+[![GitHub](https://img.shields.io/badge/GitHub-HoSuTrungNguyen3105-181717?style=for-the-badge&logo=github)](https://github.com/HoSuTrungNguyen3105)
+[![Location](https://img.shields.io/badge/Location-Da%20Nang%2C%20Vietnam-red?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Da+Nang+Vietnam)
 
+</div>
 
-Building modern web applications and exploring practical AI integrations, multi-model workflows, and intelligent agents.
+------------------------------------------------------------------------
 
+## 👨‍💻 About Me
 
+- Full-Stack Developer with **over 1 year of hands-on experience**
+  contributing to web applications and business systems.
+- Interested in building **AI-powered applications**, multi-model
+  experiences, and agent-based workflows.
+- Experienced with frontend development, backend APIs, database
+  integration, and workflow automation.
+- Use AI tools for coding assistance, debugging, technical research, and
+  improving development workflows.
+- Based in **Da Nang, Vietnam**.
 
-!\[GitHub](https://img.shields.io/badge/GitHub-HoSuTrungNguyen3105-181717?style=for-the-badge\&logo=github)
+## 🛠️ Technical Skills
 
-!\[Location](https://img.shields.io/badge/Location-Da\_Nang,\_Vietnam-red?style=for-the-badge\&logo=googlemaps\&logoColor=white)
+### AI & Automation
 
+- Multi-model AI integration: OpenAI, Gemini, Groq
+- AI-assisted coding, debugging, and technical research
+- AI agent development concepts: function calling and tool execution
+- Workflow automation with n8n
+- Tool integrations: Calculator, DateTime, and Data Analyzer
 
+### Frontend
 
-\---
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff)
+![Tailwind
+CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff)
 
+### Backend & APIs
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=fff)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=fff)
+![Spring
+Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=fff)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=fff)
 
-\## 👨‍💻 About Me
+### Database & Developer Tools
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff)
+![SQL
+Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=fff)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=fff)
 
+## 🤖 AI-Focused Project
 
-\- Full-Stack Developer with \*\*over 1 year of hands-on experience\*\* in web application development.
+### 🧠 MindFlow AI — AI Knowledge Hub
 
-\- Interested in building \*\*AI-powered applications, AI agents, and intelligent automation systems\*\*.
+A full-stack AI workspace focused on multi-model interaction and AI
+agent workflows.
 
-\- Experienced in frontend development, backend APIs, database integration, and workflow automation.
+- Integrated multiple AI providers, including **OpenAI, Gemini, and
+  Groq**.
+- Built multi-model chat with real-time response streaming and
+  side-by-side comparison of **2–4 model outputs**.
+- Developed an **AI Agent Studio** with function calling and tool
+  execution for Calculator, DateTime, and Data Analyzer.
+- Added execution history and tool traces to help inspect agent
+  activity.
+- Implemented user authentication and provider API-key management.
 
-\- Passionate about exploring LLMs and applying AI to solve practical problems.
+**Tech stack:** Next.js, FastAPI, Python, MongoDB, Zustand, Tailwind
+CSS, Docker Compose.
 
-\- Based in \*\*Da Nang, Vietnam\*\*.
+- Live demo: [MindFlow
+  AI](https://ai-knowledge-hub-intelligent-document-cmfu.onrender.com/dashboard)
+- Source code: [AI Knowledge Hub on
+  GitHub](https://github.com/HoSuTrungNguyen3105/AI_Knowledge_Hub_Intelligent_Document_Assistant)
 
+## 📊 GitHub Statistics
 
+<div align="center">
 
-\---
+![GitHub
+Stats](https://github-readme-stats.vercel.app/api?username=HoSuTrungNguyen3105&show_icons=true&theme=tokyonight&hide_border=true)
 
+![Top
+Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HoSuTrungNguyen3105&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub
+Streak](https://streak-stats.demolab.com?user=HoSuTrungNguyen3105&theme=tokyonight&hide_border=true)
 
-\## 🛠️ Technical Skills
+</div>
 
+## 📫 Connect With Me
 
+- GitHub: [@HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
+- Email:
+  [<hosutrungnguyen3105@gmail.com>](mailto:hosutrungnguyen3105@gmail.com)
 
-\### 🤖 AI Development \& Automation
+------------------------------------------------------------------------
 
+<div align="center">
 
+*Thanks for visiting my profile! Feel free to explore my AI project.*
 
-\- Multi-model AI Integration
-
-\- LLM API Integration
-
-\- AI Agent Development
-
-\- Function Calling \& Tool Execution
-
-\- Prompt Engineering
-
-\- AI-assisted Coding \& Debugging
-
-\- Workflow Automation with n8n
-
-\- Technical Research \& AI-powered Productivity
-
-
-
-\### 🧠 AI Tools \& Platforms
-
-
-
-Tools I use for software development, research, problem-solving, and exploring AI capabilities.
-
-
-
-!\[OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
-
-!\[Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)
-
-!\[DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge)
-
-!\[Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge\&logo=x\&logoColor=white)
-
-
-
-\### 🔌 AI Providers Integrated
-
-
-
-AI providers currently integrated into MindFlow AI:
-
-
-
-!\[OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
-
-!\[Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
-
-!\[Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-
-
-
-\### 🎨 Frontend
-
-
-
-!\[React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-
-!\[Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-
-!\[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=000)
-
-!\[TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=fff)
-
-!\[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=fff)
-
-!\[CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=fff)
-
-!\[SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge\&logo=sass\&logoColor=fff)
-
-!\[Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=fff)
-
-!\[Material UI](https://img.shields.io/badge/Material--UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)
-
-!\[Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-
-
-
-\### ⚙️ Backend \& APIs
-
-
-
-!\[Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=fff)
-
-!\[FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=fff)
-
-!\[Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=fff)
-
-!\[Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-
-!\[NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
-
-!\[Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=fff)
-
-!\[Spring Boot](https://img.shields.io/badge/Spring\_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=fff)
-
-!\[PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=fff)
-
-!\[C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)
-
-
-
-\### 🗄️ Database \& Developer Tools
-
-
-
-!\[MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=fff)
-
-!\[PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=fff)
-
-!\[SQL Server](https://img.shields.io/badge/SQL\_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=fff)
-
-!\[Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=fff)
-
-!\[Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=fff)
-
-!\[Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=fff)
-
-!\[n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=fff)
-
-
-
-\---
-
-
-
-\## 🚀 AI Projects
-
-
-
-\### 🧠 MindFlow AI — Intelligent AI Knowledge Hub
-
-
-
-A full-stack AI workspace designed to explore multi-model interactions, AI agents, and intelligent tool execution.
-
-
-
-\*\*Key Features\*\*
-
-
-
-\- Multi-model AI Chat with OpenAI, Gemini, and Groq.
-
-\- Real-time AI response streaming.
-
-\- Side-by-side comparison of 2–4 AI model outputs.
-
-\- AI Agent Studio with Function Calling and Tool Execution.
-
-\- Integrated tools: Calculator, DateTime, and Data Analyzer.
-
-\- Execution History and Tool Traces.
-
-\- User Authentication and AI Provider API Key Management.
-
-
-
-\*\*Tech Stack\*\*
-
-
-
-Next.js · FastAPI · Python · MongoDB · Zustand · Tailwind CSS · Docker Compose
-
-
-
-\- Live Demo: \[MindFlow AI](https://ai-knowledge-hub-intelligent-document-cmfu.onrender.com/dashboard)
-
-\- GitHub: \[AI Knowledge Hub](https://github.com/HoSuTrungNguyen3105/AI\_Knowledge\_Hub\_Intelligent\_Document\_Assistant)
-
-
-
-\---
-
-
-
-\## 📊 GitHub Statistics
-
-
-
-!\[GitHub Stats](https://github-readme-stats.vercel.app/api?username=HoSuTrungNguyen3105\&show\_icons=true\&theme=tokyonight\&hide\_border=true)
-
-
-
-!\[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HoSuTrungNguyen3105\&layout=compact\&theme=tokyonight\&hide\_border=true)
-
-
-
-!\[GitHub Streak](https://streak-stats.demolab.com?user=HoSuTrungNguyen3105\&theme=tokyonight\&hide\_border=true)
-
-
-
-\---
-
-
-
-\## 📫 Connect With Me
-
-
-
-\- GitHub: \[@HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
-
-\- Email: \[hosutrungnguyen3105@gmail.com](mailto:hosutrungnguyen3105@gmail.com)
-
-
-
-\---
-
-
-
-\*\*Thanks for visiting my profile! Let's build something intelligent together.\*\*
-
+</div>
